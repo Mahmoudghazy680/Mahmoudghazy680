@@ -1,16 +1,13 @@
-## Hi there 👋
+# Mahmoud Ghazy
 
-<!--
-**Mahmoudghazy680/Mahmoudghazy680** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of Graphity Group in Cairo. Also R&D manager at Pinnacle-Misr. ERPNext implementations and custom software for growing businesses.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ERPNext implementations and customization
+- Custom web and desktop apps for operations, finance and HR
+- Integrations between ERP and the systems a business already runs
+
+**Stack:** Python, Frappe/ERPNext, Django, JavaScript, MariaDB
+
+[graphitygroup.com](https://graphitygroup.com)
